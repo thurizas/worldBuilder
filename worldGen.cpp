@@ -8,7 +8,7 @@
 #include <unistd.h>
 #endif
 
-static uint32_t g_dbgLevel = CLogger::level::WARNING;
+static uint32_t g_dbgLevel = CLogger::level::DEBUG; //CLogger::level::WARNING;
 
 int main(int argc, char** argv)
 {
@@ -20,7 +20,7 @@ int main(int argc, char** argv)
 
   CLogger* pLogger = CLogger::getInstance();
   pLogger->regOutDevice(0, cmdColorOut);
-  pLogger->setLevel(CLogger::level::WARNING);
+  pLogger->setLevel(g_dbgLevel);
   pLogger->outMsg(cmdLine, CLogger::level::SUCCESS, "logging engine initialized, log level is %d", g_dbgLevel);
 
   mainFrm    mainfrm;

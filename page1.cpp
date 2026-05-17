@@ -179,7 +179,8 @@ void page1::onInitData()
 void page1::generate()
 {
   (m_res.type).clear();
-  m_tblSuns->clear();
+  m_tblSuns->setRowCount(0);  //m_tblSuns->clear();
+  m_tblSuns->setRowCount(4);
   genMainMass();
   genCompanions();
   genMainDetails();

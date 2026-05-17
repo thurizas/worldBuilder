@@ -23,40 +23,40 @@ static const double_t MSOL = 1988500E24;                // mass of sun =  1.9885
 
 
 // physical constants related to earth ...
-static const float DANGVEL = -1.3E-15;                  // change in earths angular velocity, radians/sec year
-static const float DEARTH = 5513.0f;                   // density of earth = 5513 kg/m^3
-static const float REARTH = 6378.137f;                 // radius of earth = 6378.137 km
-static const float MEARTH = 5.9722E24f;                // mass of earth = 5.9722E24 kg
-static const float EGRAV = 980.7;                     // gravity as earth surface in cm per s^2
-static const float EEXOTEMP = 1273.0f;
-static const float MSOL_IN_EMASS = MSOL / MEARTH;         // suns mass expresses in terms of earth mass
-static const float SIDD2SECS = 86164.0905f;               // 1 sidereal day = 86164.0906 seconds
-static const float SIDY2DAYS = 365.256363f;               // 1 sidereal year = 365.256363 days
-static const float SIDY2SECS = SIDY2DAYS * SIDD2SECS;     // 1 sidereal year = 31,471,982.3172 seconds
-static const float SEC2HOUR = 3600.0f;                   // 1 hour = 60 min * 60 sec/min = 3600 seconds per hour 
-static const float earthTilt = 23.4f;                     // earths axial tilt, in degrees
-static const float EARTH_ALBEDO = 0.30f;                  // earths albedo.
-static const float EARTH_CONVECTION_FACTOR = 0.43f;		    // from Hart, eq.20			 
-static const float EARTH_WATER_MASS_PER_AREA = 3.83E15;   // grams per square kilo 
-static const float CLOUD_COVERAGE_FACTOR = 1.839E-8;      // Km^2/kg
-static const float EARTH_EFFECTIVE_TEMP = 250.0f;         // effective temperature, degrees Kelvin
-static const float FREEZING_POINT_OF_WATER = 273.15f;	    // Units of degrees Kelvin	 
-static const float EARTH_AVERAGE_CELSIUS = 14.0f;			    // Average Earth Temperature  
-static const float EARTH_AVERAGE_KELVIN = EARTH_AVERAGE_CELSIUS + FREEZING_POINT_OF_WATER;
-static const float EARTH_SURF_PRES = 1013.25;             // atmospheric pressure at surface = 1013.25 millibars
-static const float EARTH_SURF_PRES_IN_MMHG = 760.0f;		  // Dole p. 15				*/
-static const float EARTH_SURF_PRES_IN_PSI = 14.696f;		  // Pounds per square inch	*/
-static const float GAS_RETENTION_THRESHOLD = 6.0;			    // ratio of esc vel to RMS vel */
+static const double_t DANGVEL = -1.3E-15;                  // change in earths angular velocity, radians/sec year
+static const double_t DEARTH = 5513.0;                   // density of earth = 5513 kg/m^3
+static const double_t REARTH = 6378.137;                 // radius of earth = 6378.137 km
+static const double_t MEARTH = 5.9722E24;                // mass of earth = 5.9722E24 kg
+static const double_t EGRAV = 980.7;                     // gravity as earth surface in cm per s^2
+static const double_t EEXOTEMP = 1273.0;
+static const double_t MSOL_IN_EMASS = MSOL / MEARTH;         // suns mass expresses in terms of earth mass
+static const double_t SIDD2SECS = 86164.0905;               // 1 sidereal day = 86164.0906 seconds
+static const double_t SIDY2DAYS = 365.256363;               // 1 sidereal year = 365.256363 days
+static const double_t SIDY2SECS = SIDY2DAYS * SIDD2SECS;     // 1 sidereal year = 31,471,982.3172 seconds
+static const double_t SEC2HOUR = 3600.0;                   // 1 hour = 60 min * 60 sec/min = 3600 seconds per hour 
+static const double_t earthTilt = 23.4;                     // earths axial tilt, in degrees
+static const double_t EARTH_ALBEDO = 0.30;                  // earths albedo.
+static const double_t EARTH_CONVECTION_FACTOR = 0.43;		    // from Hart, eq.20			 
+static const double_t EARTH_WATER_MASS_PER_AREA = 3.83E15;   // grams per square kilo 
+static const double_t CLOUD_COVERAGE_FACTOR = 1.839E-8;      // Km^2/kg
+static const double_t EARTH_EFFECTIVE_TEMP = 250.0;         // effective temperature, degrees Kelvin
+static const double_t FREEZING_POINT_OF_WATER = 273.15;	    // Units of degrees Kelvin	 
+static const double_t EARTH_AVERAGE_CELSIUS = 14.0;			    // Average Earth Temperature  
+static const double_t EARTH_AVERAGE_KELVIN = EARTH_AVERAGE_CELSIUS + FREEZING_POINT_OF_WATER;
+static const double_t EARTH_SURF_PRES = 1013.25;             // atmospheric pressure at surface = 1013.25 millibars
+static const double_t EARTH_SURF_PRES_IN_MMHG = 760.0;		  // Dole p. 15				*/
+static const double_t EARTH_SURF_PRES_IN_PSI = 14.696;		  // Pounds per square inch	*/
+static const double_t GAS_RETENTION_THRESHOLD = 6.0;			    // ratio of esc vel to RMS vel */
 
-static const float ASTEROID_MASS_LIMIT = 0.001f;          // in units of earth masses
+static const double_t ASTEROID_MASS_LIMIT = 0.001;          // in units of earth masses
 
 // constants for astronomical distance and conversions.
-static const float AU2KM = 149597871.;                // 1 AU = 149,597,870     km
-static const float AU2M = 1000 * AU2KM;               // 1 AU = 149,597,870,000 m
-static const float AU2LY = 1.5813e-5f;                // 1 AU = 0.000015813     ly
-static const float M2AU = 6.68458712E-12f;            // 1 m = 6.68458712e-12   AU
-static const float PC2LY = 3.26156f;                  // 1 pc = 3.26156 ly
-static const float CM2KM = 100000;                    // cm in a km
-static const float MB2BAR = 1000.0f;                  // 1000 millibar to a bar
-static const float KM2M = 1000.0f;                    // 1 km = 1000 m
+static const double_t AU2KM = 149597871.;                // 1 AU = 149,597,870     km
+static const double_t AU2M = 1000 * AU2KM;               // 1 AU = 149,597,870,000 m
+static const double_t AU2LY = 1.5813e-5;                // 1 AU = 0.000015813     ly
+static const double_t M2AU = 6.68458712E-12;            // 1 m = 6.68458712e-12   AU
+static const double_t PC2LY = 3.26156;                  // 1 pc = 3.26156 ly
+static const double_t CM2KM = 100000;                    // cm in a km
+static const double_t MB2BAR = 1000.0;                  // 1000 millibar to a bar
+static const double_t KM2M = 1000.0;                    // 1 km = 1000 m
 #endif
